@@ -25,5 +25,12 @@ pipeline {
                 }
             }
         }
+        stage('SonarQube Analysis') {  // <-- Étape ajoutée
+            steps {
+                withSonarQubeEnv('SonarQube') {  // 'SonarQube' = nom de votre configuration SonarQube dans Jenkins
+                    sh 'mvn sonar:sonar'
+                }
+            }
+        }
     }
 }
