@@ -28,7 +28,7 @@ pipeline {
         stage('SonarQube Analysis') {  // <-- Étape ajoutée
             steps {
                 withSonarQubeEnv('SonarQube') {  // 'SonarQube' = nom de votre configuration SonarQube dans Jenkins
-                    sh 'mvn sonar:sonar'
+                    sh 'mvn sonar:sonar -Dsonar.login=sqa_814f9de956e0db9d4dc391f8e6b29b63e64ea954'
                 }
             }
         }
