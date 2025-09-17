@@ -7,7 +7,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/votre-utilisateur/bibliotheque-app.git'
+                git branch: 'main', url: 'https://github.com/Narjiss77/bibliotheque-app.git'
             }
         }
         stage('Build') {
